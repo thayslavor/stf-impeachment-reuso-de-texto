@@ -1,0 +1,785 @@
+doc_id,author_id,author_role,party_at_protocol,signature_present,signature_page,author_order,evidence,evidence_source,confidence
+DEN-1960-001,AUT239,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+DEN-1960-001,AUT253,autor_nao_signatario,,,,2,ementa do Senado ('Do Senhor Paulo Martins Torres'); o PDF não traz a peça,Senado,medium
+DEN-1960-002,AUT239,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+DEN-1960-002,AUT253,autor_nao_signatario,,,,2,ementa do Senado ('Do Senhor Paulo Martins Torres'); o PDF não traz a peça,Senado,medium
+DIV-1989-009,AUT139,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+DIV-1995-021,AUT260,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+DIV-1997-006,AUT033,autor_nao_signatario,,,,1,ficha do Senado ('Autor: Cidadão Antônio Pereira Reis'); o PDF não traz a peça,Senado,high
+DIV-1997-006,AUT033,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2001-014,AUT176,autor_signatario,,,,1,capa do Senado ('Autor: Laudemiro Ribeiro de Souza (representado pelo advogado Delmiro Aparecido Gouveia)') e qualificação,documento (leitura assistida),high
+PET-2001-014,AUT322,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2003-012,AUT159,autor_signatario,,,,1,capa do Senado e título eleitoral anexo,documento (leitura assistida),medium
+PET-2003-012,AUT159,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2005-013,AUT188,autor_signatario,,,,1,"qualificação p.1 ('LÚCIO BARBOZA ... vem, assistido pelo advogado')",documento (leitura assistida),high
+PET-2005-013,AUT188,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2005-014,AUT295,autor_signatario,,,,1,"qualificação p.1 ('SÉRGIO AUGUSTO PEREIRA DE BORJA, brasileiro')",documento (leitura assistida),medium
+PET-2005-014,AUT295,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2008-001,AUT054,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2008-001,AUT054,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2015-001,AUT229,autor_signatario,,,,1,qualificação p.1 ('servidor público federal'),documento (leitura assistida),high
+PET-2015-001,AUT229,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2015-010,AUT178,autor_signatario,,,,1,"qualificação p.1 e fecho ('Valença/BA, 25 de setembro de 2015')",documento (leitura assistida),high
+PET-2015-010,AUT178,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-001,AUT288,autor_signatario,,,,1,qualificação p.1 ('advogado ... OAB/SP sob o n.º 306.540'),documento (leitura assistida),high
+PET-2016-001,AUT288,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-002,AUT004,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-005,AUT218,autor_signatario,,,,1,qualificação p.1 ('advogado ... Seccional de Santa Catarina'); fecho com OAB/SC 32.913,documento (leitura assistida),high
+PET-2016-005,AUT218,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-007,AUT290,autor_signatario,,,,1,qualificação p.1 ('Administrador de Empresas'),documento (leitura assistida),high
+PET-2016-007,AUT290,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-008,AUT080,autor_signatario,,,,1,qualificação p.1 ('médico'),documento (leitura assistida),high
+PET-2016-008,AUT080,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-009,AUT106,autor_signatario,,,,1,"qualificação p.1 ('subscrevendo ainda, esta petição, o seu advogado (procuração anexa)')",documento (leitura assistida),medium
+PET-2016-009,AUT106,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-010,AUT234,autor_signatario,,,,1,qualificação p.1 e fecho ('Santo André ... Maurício Vicente Silverio'),documento (leitura assistida),high
+PET-2016-010,AUT234,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-011,AUT012,coautor_signatario,,,,1,qualificação conjunta no início da peça,documento (leitura assistida),medium
+PET-2016-011,AUT023,coautor_signatario,,,,2,qualificação conjunta no início da peça,documento (leitura assistida),high
+PET-2016-011,AUT032,coautor_signatario,,,,3,qualificação conjunta no início da peça,documento (leitura assistida),medium
+PET-2016-011,AUT051,autor_signatario,,,,4,qualificação p.1 ('advogado inscrito na OAB/SP sob nº 11.199'),documento (leitura assistida),high
+PET-2016-011,AUT051,autor_registrado_senado,,,,4,campo Autor do levantamento do Senado,Senado,high
+PET-2016-011,AUT090,coautor_signatario,,,,5,qualificação conjunta no início da peça,documento (leitura assistida),medium
+PET-2016-011,AUT101,coautor_signatario,,,,6,qualificação conjunta no início da peça,documento (leitura assistida),high
+PET-2016-011,AUT105,coautor_signatario,,,,7,qualificação conjunta no início da peça,documento (leitura assistida),medium
+PET-2016-011,AUT278,coautor_signatario,,,,8,qualificação conjunta no início da peça,documento (leitura assistida),medium
+PET-2016-011,AUT299,coautor_signatario,,,,9,qualificação conjunta no início da peça,documento (leitura assistida),medium
+PET-2016-012,AUT058,autor_signatario,,,,1,"qualificação p.1 ('cidadão brasileiro, ex-Procurador-Geral da República')",documento (leitura assistida),high
+PET-2016-012,AUT058,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-012,AUT124,coautor_signatario,,,,2,qualificação p.1 ('cidadã brasileira'),documento (leitura assistida),high
+PET-2016-012,AUT318,coautor_signatario,,,,3,qualificação p.1,documento (leitura assistida),high
+PET-2016-013,AUT102,autor_signatario,,,,1,fecho ('Fabio Mesquita Ribeiro OAB/SP 71.812'),documento (leitura assistida),high
+PET-2016-013,AUT102,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-015,AUT218,autor_signatario,,,,1,qualificação p.1 e rodapé do escritório (Taió-SC),documento (leitura assistida),high
+PET-2016-015,AUT218,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2016-016,AUT126,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2017-001,AUT049,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2017-001,AUT049,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2017-002,AUT129,coautor_signatario,,,,1,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2017-002,AUT129,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2017-003,AUT015,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2017-004,AUT218,autor_signatario,,,,1,qualificação p.1 ('advogado regularmente inscrito na Ordem dos Advogados do Brasil'),documento (leitura assistida),high
+PET-2017-004,AUT218,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2017-005,AUT226,autor_signatario,,,,1,qualificação p.1 ('ativista político'),documento (leitura assistida),high
+PET-2017-005,AUT226,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2017-006,AUT058,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2017-008,AUT120,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2017-009,AUT302,autor_signatario,,,,1,qualificação p.1 ('microempreendedora'),documento (leitura assistida),high
+PET-2017-009,AUT302,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2017-010,AUT257,autor_signatario,,,,1,qualificação p.1 ('advogado (OAB-MA 417)'),documento (leitura assistida),high
+PET-2017-010,AUT257,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2018-001,AUT089,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura no fecho,documento (leitura assistida),high
+PET-2018-001,AUT089,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2018-001,AUT252,coautor_signatario,,TRUE,,2,qualificação p.1 e assinatura no fecho,documento (leitura assistida),high
+PET-2018-002,AUT041,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2018-002,AUT041,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2018-003,AUT114,autor_signatario,,TRUE,,1,qualificação p.1 e fecho 'OAB/AC 4612',documento (leitura assistida),high
+PET-2018-003,AUT114,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2018-004,AUT173,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2018-004,AUT173,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2018-004,AUT189,coautor_signatario,,,,2,qualificação p.1,documento (leitura assistida),high
+PET-2018-004,AUT237,coautor_signatario,,,,3,qualificação p.1,documento (leitura assistida),high
+PET-2018-005,AUT308,autor_signatario,,,,1,qualificação p.1; peça de razões complementares à PET 9/2017 (Gilmar Mendes),documento (leitura assistida),high
+PET-2018-005,AUT308,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2018-006,AUT050,coautor_signatario,,,,1,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2018-006,AUT116,autor_signatario,,,,2,qualificação p.1,documento (leitura assistida),high
+PET-2018-006,AUT116,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2018-006,AUT208,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2018-006,AUT218,coautor_signatario,,,,4,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2018-007,AUT040,coautor_signatario,,TRUE,,1,qualificação p.2 (OCR 'ESA TORRENTS DE SORDI') e reconhecimento de firma,documento (leitura assistida),high
+PET-2018-007,AUT050,coautor_signatario,,TRUE,,2,qualificação p.1 e reconhecimento de firma,documento (leitura assistida),high
+PET-2018-007,AUT218,autor_signatario,,TRUE,,3,qualificação p.1 e reconhecimento de firma no fecho,documento (leitura assistida),high
+PET-2018-007,AUT218,autor_registrado_senado,,,,3,campo Autor do levantamento do Senado,Senado,high
+PET-2018-008,AUT292,autor_signatario,,,,1,qualificação p.1 (estudante),documento (leitura assistida),high
+PET-2018-008,AUT292,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2018-009,AUT288,autor_signatario,,TRUE,,1,qualificação p.1 e fecho OAB/SP 306.540,documento (leitura assistida),high
+PET-2018-009,AUT288,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2018-010,AUT003,coautor_signatario,,,,1,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2018-010,AUT181,coautor_signatario,,,,2,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2018-010,AUT182,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2018-010,AUT183,coautor_signatario,,,,4,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2018-010,AUT217,coautor_signatario,,,,5,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2018-010,AUT237,autor_signatario,,TRUE,,6,qualificação p.1 e assinaturas no fecho,documento (leitura assistida),high
+PET-2018-010,AUT237,autor_registrado_senado,,,,6,campo Autor do levantamento do Senado,Senado,high
+PET-2019-001,AUT008,autor_signatario,,,,1,qualificação p.1 (primeira de 8 denunciantes),documento (leitura assistida),high
+PET-2019-001,AUT008,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-001,AUT137,coautor_signatario,,,,2,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-001,AUT148,coautor_signatario,,,,3,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-001,AUT154,coautor_signatario,,,,4,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-001,AUT238,coautor_signatario,,,,5,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-001,AUT256,coautor_signatario,,,,6,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-001,AUT274,coautor_signatario,,,,7,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-001,AUT306,coautor_signatario,,,,8,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-002,AUT001,coautor_signatario,,TRUE,,1,qualificação p.1 (corretora de imóveis),documento (leitura assistida),high
+PET-2019-002,AUT043,coautor_signatario,,,,2,qualificação p.1 'deputada federal',documento (leitura assistida),high
+PET-2019-002,AUT181,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-002,AUT237,autor_signatario,,TRUE,,4,qualificação p.1; mesmo texto e fecho da PET 10/2018 (datado de 05/12/2018),documento (leitura assistida),high
+PET-2019-002,AUT237,autor_registrado_senado,,,,4,campo Autor do levantamento do Senado,Senado,high
+PET-2019-002,AUT288,coautor_signatario,,,,5,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-003,AUT001,coautor_signatario,,,,1,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-003,AUT237,coautor_signatario,,TRUE,,2,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2019-003,AUT288,autor_signatario,,,,3,qualificação p.1,documento (leitura assistida),high
+PET-2019-003,AUT288,autor_registrado_senado,,,,3,campo Autor do levantamento do Senado,Senado,high
+PET-2019-004,AUT131,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2019-004,AUT131,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-005,AUT288,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2019-005,AUT288,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-006,AUT015,coautor_signatario,,,,1,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-006,AUT040,autor_signatario,,TRUE,,2,qualificação p.1 'servidora pública-deputada federal',documento (leitura assistida),high
+PET-2019-006,AUT040,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2019-006,AUT050,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-006,AUT052,coautor_signatario,,,,4,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-006,AUT057,coautor_signatario,,TRUE,,5,qualificação p.1,documento (leitura assistida),high
+PET-2019-006,AUT088,coautor_signatario,,,,6,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-006,AUT128,coautor_signatario,,,,7,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-006,AUT198,coautor_signatario,,,,8,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-006,AUT205,coautor_signatario,,,,9,qualificação 'servidora pública-secretária parlamentar',documento (leitura assistida),high
+PET-2019-006,AUT214,coautor_signatario,,,,10,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-006,AUT215,coautor_signatario,,,,11,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-006,AUT242,coautor_signatario,,,,12,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-006,AUT280,coautor_signatario,,,,13,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2019-006,AUT303,coautor_signatario,,TRUE,,14,fecho 'Deputada Federal',documento (leitura assistida),high
+PET-2019-007,AUT173,coautor_signatario,,,,1,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-007,AUT189,coautor_signatario,,,,2,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-007,AUT237,autor_signatario,,,,3,qualificação p.1,documento (leitura assistida),high
+PET-2019-007,AUT237,autor_registrado_senado,,,,3,campo Autor do levantamento do Senado,Senado,high
+PET-2019-008,AUT225,autor_signatario,,,,1,"qualificação p.1 'advogado, portador da carteira OAB/RJ nº 117.369'",documento (leitura assistida),high
+PET-2019-008,AUT225,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-009,AUT221,autor_signatario,,TRUE,,1,qualificação p.1 'Senador da República' e fecho,documento (leitura assistida),high
+PET-2019-009,AUT221,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-010,AUT014,autor_signatario,,,,1,qualificação p.1 'Senador da República',documento (leitura assistida),high
+PET-2019-010,AUT014,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-011,AUT302,autor_signatario,,,,1,campo Autor do Senado; texto da peça com OCR de baixa qualidade,Senado,medium
+PET-2019-011,AUT302,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-012,AUT232,apoiador_citado,,,,1,fecho 'Apoiadores Mauricio dos Santos Pereira Paulo Generoso Movimento República de Curitiba',documento (leitura assistida),high
+PET-2019-012,AUT252,apoiador_citado,,,,2,fecho,documento (leitura assistida),high
+PET-2019-012,AUT289,autor_signatario,,,,3,campo Autor do Senado; fecho cita apoiadores,Senado,medium
+PET-2019-012,AUT289,autor_registrado_senado,,,,3,campo Autor do levantamento do Senado,Senado,high
+PET-2019-013,AUT173,coautor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2019-013,AUT189,coautor_signatario,,,,2,qualificação p.1 (OAB-DF 20.287),documento (leitura assistida),high
+PET-2019-013,AUT237,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-013,AUT237,autor_registrado_senado,,,,3,campo Autor do levantamento do Senado,Senado,high
+PET-2019-014,AUT173,coautor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2019-014,AUT189,coautor_signatario,,,,2,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-014,AUT237,autor_signatario,,,,3,qualificação p.1,documento (leitura assistida),high
+PET-2019-014,AUT237,autor_registrado_senado,,,,3,campo Autor do levantamento do Senado,Senado,high
+PET-2019-015,AUT147,coautor_signatario,,,,1,"qualificação p.2 ('advogada, Deputada Estadual em São Paulo')",documento (leitura assistida),high
+PET-2019-015,AUT211,autor_signatario,,,,2,qualificação p.2; peça principal p.1-30 (25/07/2019),documento (leitura assistida),high
+PET-2019-015,AUT211,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2019-015,AUT262,coautor_signatario,,,,3,qualificação p.2,documento (leitura assistida),high
+PET-2019-015,AUT271,coautor_signatario,,,,4,qualificação p.2,documento (leitura assistida),high
+PET-2019-016,AUT026,autor_signatario,,,,1,qualificação p.1 ('integrante do povo brasileiro'),documento (leitura assistida),high
+PET-2019-016,AUT026,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-016,AUT233,coautor_signatario,,,,2,qualificação p.1 (OAB-SP 062.996),documento (leitura assistida),high
+PET-2019-017,AUT184,coautor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2019-017,AUT184,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-017,AUT255,autor_signatario,,,,2,qualificação p.1,documento (leitura assistida),high
+PET-2019-017,AUT255,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2019-018,AUT288,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2019-018,AUT288,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-019,AUT199,autor_signatario,,,,1,campo Autor do Senado; texto em nome de movimentos,Senado,medium
+PET-2019-019,AUT199,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-020,AUT297,autor_signatario,,,,1,qualificação p.1 'Senador da República' (Major Olimpio),documento (leitura assistida),high
+PET-2019-020,AUT297,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2019-021,AUT161,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2019-021,AUT161,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-001,AUT040,autor_signatario,,TRUE,,1,qualificação p.1 'Deputada Federal',documento (leitura assistida),high
+PET-2020-001,AUT040,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-001,AUT048,coautor_signatario,,,,2,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2020-001,AUT107,coautor_signatario,,,,3,qualificação p.1,documento (leitura assistida),medium
+PET-2020-001,AUT115,coautor_signatario,,,,4,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2020-002,AUT194,autor_signatario,,,,1,qualificação p.1 'Senador da República',documento (leitura assistida),high
+PET-2020-002,AUT194,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-003,AUT082,autor_signatario,,TRUE,,1,qualificação p.1 e fecho com firma reconhecida,documento (leitura assistida),high
+PET-2020-003,AUT082,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-005,AUT018,autor_signatario,NOVO,TRUE,,1,qualificação p.1 'Deputado Estadual... eleito pelo PARTIDO NOVO' e 'por seus advogados',documento (leitura assistida),high
+PET-2020-005,AUT018,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-006,AUT163,autor_signatario,PL,,,1,qualificação p.1 'Deputado Federal (PL/SP)' (Capitão Augusto),documento (leitura assistida),high
+PET-2020-006,AUT163,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-007,AUT235,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2020-007,AUT235,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-009,AUT029,autor_signatario,,,,1,qualificação p.3,documento (leitura assistida),high
+PET-2020-009,AUT029,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-010,AUT197,coautor_signatario,,TRUE,,1,qualificação e firma reconhecida,documento (leitura assistida),high
+PET-2020-010,AUT279,autor_signatario,PTB,TRUE,,2,qualificação p.1 e firma reconhecida,documento (leitura assistida),high
+PET-2020-010,AUT279,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2020-011,AUT052,coautor_signatario,PSL,,,1,lista de assinaturas com partido (p. 16): Dep. Chris Tonietto (PSL/RJ),documento (extração automática),medium
+PET-2020-011,AUT065,autor_signatario,PSL,TRUE,,2,ofício e lista de assinaturas eletrônicas 'Dep. Daniel Silveira (PSL/RJ)',documento (leitura assistida),high
+PET-2020-011,AUT065,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2020-011,AUT201,coautor_signatario,PSL,,,3,lista de assinaturas com partido (p. 16): Dep. Major Fabiana (PSL/RJ),documento (extração automática),medium
+PET-2020-012,AUT244,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2020-012,AUT244,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-013,AUT191,autor_signatario,,,,1,qualificação p.1 'Senador da República',documento (leitura assistida),high
+PET-2020-013,AUT191,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-014,AUT162,autor_signatario,,TRUE,,1,qualificação p.1 e fecho '(Deputado Federal)',documento (leitura assistida),high
+PET-2020-014,AUT162,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-015,AUT158,autor_signatario,,TRUE,,1,fecho 'JORGE KAJURU REIS DA COSTA NASSER' (p.11),documento (leitura assistida),high
+PET-2020-015,AUT158,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-016,AUT010,coautor_signatario,,,,1,'Documento autenticado por: Dep. BIBO NUNES' e qualificação,documento (leitura assistida),medium
+PET-2020-016,AUT013,autor_signatario,,TRUE,,2,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2020-016,AUT013,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2020-016,AUT020,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2020-016,AUT043,coautor_signatario,,,,4,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2020-016,AUT088,coautor_signatario,,,,5,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2020-017,AUT010,autor_signatario,,,,1,qualificação p.1 'Deputado Federal',documento (leitura assistida),high
+PET-2020-017,AUT010,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-018,AUT298,autor_signatario,,,,1,e-mail de envio e peça,documento (leitura assistida),high
+PET-2020-018,AUT298,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2020-019,AUT286,autor_signatario,,,,1,qualificação p.2 ('advogando neste ato em causa própria'),documento (leitura assistida),high
+PET-2020-019,AUT286,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-001,AUT038,autor_signatario,,,,1,qualificação p.4 e p.19 (representação criminal com 974 folhas),documento (leitura assistida),high
+PET-2021-001,AUT038,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-002,AUT037,autor_signatario,,TRUE,,1,qualificação p.1 'representada por seu Presidente Nacional',documento (leitura assistida),high
+PET-2021-002,AUT037,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-002,AUT047,representante_legal,,TRUE,,2,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2021-002,AUT142,representante_legal,,TRUE,,3,assinatura digital no fecho,documento (leitura assistida),high
+PET-2021-003,AUT158,autor_signatario,,TRUE,,1,fecho 'JORGE KAJURU REIS DA COSTA NASSER',documento (leitura assistida),high
+PET-2021-003,AUT158,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-004,AUT187,autor_signatario,PATRIOTA,TRUE,,1,qualificação p.1 e fecho 'PATRIOTAS/ES',documento (leitura assistida),high
+PET-2021-004,AUT187,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-005,AUT060,coautor_signatario,,,,1,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2021-005,AUT197,coautor_signatario,,TRUE,,2,qualificação p.1 e assinatura,documento (leitura assistida),high
+PET-2021-005,AUT279,autor_signatario,PTB,TRUE,,3,qualificação p.1 (OCR com fonte corrompida),documento (leitura assistida),high
+PET-2021-005,AUT279,autor_registrado_senado,,,,3,campo Autor do levantamento do Senado,Senado,high
+PET-2021-006,AUT036,autor_signatario,,,,1,qualificação p.1 'representada por seu presidente',documento (leitura assistida),high
+PET-2021-006,AUT193,coautor_signatario,,TRUE,,2,qualificação p.1,documento (leitura assistida),high
+PET-2021-006,AUT193,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2021-006,AUT287,coautor_signatario,,TRUE,,3,qualificação p.1 'OABRJ 71572' e firma reconhecida,documento (leitura assistida),medium
+PET-2021-007,AUT029,autor_signatario,,TRUE,,1,qualificação p.1 e declaração com firma reconhecida,documento (leitura assistida),high
+PET-2021-007,AUT029,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-008,AUT197,coautor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2021-008,AUT279,autor_signatario,PTB,,,2,qualificação p.1 (OCR com fonte corrompida),documento (leitura assistida),high
+PET-2021-008,AUT279,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2021-009,AUT077,coautor_signatario,PODEMOS,TRUE,,1,qualificação 'Senador da República' e bloco 'PODEMOS/RN',documento (leitura assistida),high
+PET-2021-009,AUT158,coautor_signatario,CIDADANIA,TRUE,,2,qualificação 'Senador da República' e bloco de assinaturas,documento (leitura assistida),high
+PET-2021-009,AUT175,coautor_signatario,PODEMOS,TRUE,27,3,bloco de assinaturas 'LASIER MARTINS PODEMOS/RS' (p.27),documento (leitura assistida),high
+PET-2021-009,AUT191,autor_signatario,PODEMOS,TRUE,,4,qualificação p.1 e bloco de assinaturas 'PODEMOS/CE',documento (leitura assistida),high
+PET-2021-009,AUT191,autor_registrado_senado,,,,4,campo Autor do levantamento do Senado,Senado,high
+PET-2021-010,AUT240,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2021-010,AUT240,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-011,AUT232,autor_signatario,,TRUE,,1,qualificação e assinatura OAB/SP 261.515; lista de ~1.280 apoiadores,documento (leitura assistida),high
+PET-2021-011,AUT232,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-012,AUT265,coautor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2021-012,AUT275,autor_signatario,,,,2,qualificação p.1,documento (leitura assistida),high
+PET-2021-012,AUT275,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2021-013,AUT053,autor_signatario,,,,1,campo Autor do Senado; peça enviada por e-mail,Senado,medium
+PET-2021-013,AUT053,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-014,AUT135,autor_signatario,,TRUE,,1,qualificação p.1 (NUP de 2018),documento (leitura assistida),high
+PET-2021-014,AUT135,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-015,AUT092,autor_signatario,,TRUE,,1,qualificação p.1 e fecho 'Deputado Estadual do Rio Grande do Sul',documento (leitura assistida),high
+PET-2021-015,AUT092,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-016,AUT275,autor_signatario,,TRUE,,1,qualificação p.1 e firma reconhecida,documento (leitura assistida),high
+PET-2021-016,AUT275,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-017,AUT197,coautor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2021-017,AUT279,autor_signatario,PTB,,,2,qualificação p.1 (OCR com fonte corrompida),documento (leitura assistida),high
+PET-2021-017,AUT279,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2021-018,AUT247,coautor_signatario,,,,1,'segundo denunciante' (OAB/GO 57.637 e OAB/DF 64.817),documento (leitura assistida),high
+PET-2021-018,AUT247,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-019,AUT244,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura digital,documento (leitura assistida),high
+PET-2021-019,AUT244,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-020,AUT146,autor_signatario,,TRUE,,1,fecho 'Presidente da República' com firma reconhecida,documento (leitura assistida),high
+PET-2021-020,AUT146,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-021,AUT244,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura digital p.31 (número da OAB ilegível na peça; número das demais peças do autor),documento (leitura assistida),high
+PET-2021-021,AUT244,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-022,AUT244,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura digital,documento (leitura assistida),high
+PET-2021-022,AUT244,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-023,AUT244,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura digital,documento (leitura assistida),high
+PET-2021-023,AUT244,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-024,AUT244,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura digital,documento (leitura assistida),high
+PET-2021-024,AUT244,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-025,AUT045,autor_signatario,,TRUE,,1,ofício e assinatura digital 'Carlos Rocha - Presidente Equipe Rocha',documento (leitura assistida),high
+PET-2021-025,AUT045,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2021-026,AUT321,autor_signatario,,,,1,qualificação p.1 'Advogado inscrito na OAB-DF' (número tarjado),documento (leitura assistida),high
+PET-2021-026,AUT321,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2022-001,AUT010,autor_signatario,PSL,TRUE,,1,qualificação p.1 'Partido Social Liberal' e fecho 'PSL/RS',documento (leitura assistida),high
+PET-2022-001,AUT010,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2022-002,AUT162,autor_signatario,,TRUE,,1,ofício nº 012/2022/GDJMEDEI,documento (leitura assistida),high
+PET-2022-002,AUT162,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2022-003,AUT248,autor_signatario,,TRUE,,1,"p.8 ('O Denunciante é advogado ... Seccional Amazonas') e fecho p.39 (OCR lê OAB/AM 5245; adotado 5240, número registrado na PET 8/2022)",documento (leitura assistida),high
+PET-2022-003,AUT248,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2022-004,AUT138,autor_signatario,,,,1,qualificação p.1 e timbre em todas as páginas (OCR de manuscrito),documento (leitura assistida),high
+PET-2022-004,AUT138,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2022-005,AUT065,autor_signatario,,TRUE,,1,fecho 'DANIEL LÚCIO DA SILVEIRA Deputado Federal Representante',documento (leitura assistida),high
+PET-2022-005,AUT065,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2022-005,AUT247,coautor_signatario,,,,2,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2022-007,AUT172,autor_signatario,,,,1,campo Autor do Senado e candidato OAB/DF 36260,documento (leitura assistida),medium
+PET-2022-007,AUT172,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2022-008,AUT066,coautor_signatario,,,,1,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2022-008,AUT117,coautor_signatario,,,,2,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2022-008,AUT247,coautor_signatario,,,,3,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2022-008,AUT248,autor_signatario,,,,4,qualificação (i) p.1,documento (leitura assistida),high
+PET-2022-008,AUT248,autor_registrado_senado,,,,4,campo Autor do levantamento do Senado,Senado,high
+PET-2022-009,AUT249,autor_signatario,,TRUE,,1,fecho 'OAB-SP 314.237'; encaminhado pela Ouvidoria do Senado,documento (leitura assistida),high
+PET-2022-009,AUT249,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2022-011,AUT162,autor_signatario,,TRUE,,1,ofício-petição nº 078/2022/GDJMEDEI,documento (leitura assistida),high
+PET-2022-011,AUT162,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2022-012,AUT162,autor_signatario,,TRUE,,1,ofício-petição nº 146/2022/GDJMEDEI,documento (leitura assistida),high
+PET-2022-012,AUT162,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2022-013,AUT175,autor_signatario,PODEMOS,TRUE,,1,qualificação p.1 e fecho 'SENADOR LASIER MARTINS PODEMOS/RS',documento (leitura assistida),high
+PET-2022-013,AUT175,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2023-001,AUT055,coautor_signatario,,,,1,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-001,AUT066,autor_signatario,,,,2,qualificação (1),documento (leitura assistida),high
+PET-2023-001,AUT066,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2023-001,AUT185,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2023-001,AUT216,coautor_signatario,,,,4,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-001,AUT247,coautor_signatario,,,,5,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2023-001,AUT248,coautor_signatario,,,,6,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2023-002,AUT276,autor_signatario,,TRUE,,1,assinatura digital no fecho (NUP de 2022),documento (leitura assistida),high
+PET-2023-002,AUT276,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2023-003,AUT035,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2023-003,AUT035,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2023-004,AUT044,coautor_signatario,,,,1,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-004,AUT077,coautor_signatario,,,,2,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2023-004,AUT112,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2023-004,AUT175,coautor_signatario,,,,4,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2023-004,AUT190,coautor_signatario,,,,5,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2023-004,AUT191,autor_signatario,,,,6,qualificação p.1 'Senador da República',documento (leitura assistida),high
+PET-2023-004,AUT191,autor_registrado_senado,,,,6,campo Autor do levantamento do Senado,Senado,high
+PET-2023-005,AUT055,coautor_signatario,,,,1,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2023-005,AUT066,coautor_signatario,,,,2,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-005,AUT185,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2023-005,AUT216,coautor_signatario,,,,4,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-005,AUT247,coautor_signatario,,,,5,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2023-005,AUT248,autor_signatario,,,,6,qualificação (1),documento (leitura assistida),high
+PET-2023-005,AUT248,autor_registrado_senado,,,,6,campo Autor do levantamento do Senado,Senado,high
+PET-2023-005,AUT270,coautor_signatario,,,,7,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-006,AUT104,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2023-006,AUT104,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2023-007,AUT269,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura digital 'CIDADÃO',documento (leitura assistida),high
+PET-2023-007,AUT269,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2023-008,AUT150,coautor_signatario,,TRUE,,1,qualificação p.1,documento (leitura assistida),high
+PET-2023-008,AUT171,autor_signatario,,,,2,qualificação p.1,documento (leitura assistida),high
+PET-2023-008,AUT171,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2023-010,AUT119,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2023-010,AUT119,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2023-011,AUT006,coautor_signatario,,,,1,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT009,coautor_signatario,,,,2,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT010,coautor_signatario,,,,3,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT011,coautor_signatario,,,,4,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT016,coautor_signatario,,,,5,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT017,coautor_signatario,,,,6,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT019,coautor_signatario,,,,7,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT024,coautor_signatario,,,,8,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT027,coautor_signatario,,,,9,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT030,coautor_signatario,,,,10,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT040,coautor_signatario,,,,11,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2023-011,AUT043,coautor_signatario,,,,12,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT046,coautor_signatario,,,,13,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT048,coautor_signatario,,,,14,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT050,coautor_signatario,,,,15,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT052,coautor_signatario,,,,16,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT059,coautor_signatario,,,,17,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT062,coautor_signatario,,,,18,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT063,coautor_signatario,,,,19,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT064,coautor_signatario,,,,20,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT069,coautor_signatario,,,,21,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT074,coautor_signatario,,,,22,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT075,coautor_signatario,,,,23,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT077,coautor_signatario,,,,24,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT078,coautor_signatario,,,,25,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT085,coautor_signatario,,,,26,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT086,coautor_signatario,,,,27,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT088,coautor_signatario,,,,28,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT093,coautor_signatario,,,,29,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT095,coautor_signatario,,,,30,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT098,coautor_signatario,,,,31,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT099,coautor_signatario,,,,32,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT103,coautor_signatario,,,,33,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT107,coautor_signatario,,,,34,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT110,coautor_signatario,,,,35,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT111,coautor_signatario,,,,36,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT112,coautor_signatario,,,,37,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT113,coautor_signatario,,,,38,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT115,coautor_signatario,,,,39,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2023-011,AUT118,coautor_signatario,,,,40,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT121,coautor_signatario,,,,41,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT122,coautor_signatario,,,,42,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT123,coautor_signatario,,,,43,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT145,coautor_signatario,,,,44,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT151,coautor_signatario,,,,45,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT153,coautor_signatario,,,,46,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT156,coautor_signatario,,,,47,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT160,autor_signatario,PL,,,48,campo Autor do Senado e lista de 12 senadores e 70 deputados (Agência Senado 19/07/2023: PL-SC),documento (leitura assistida),high
+PET-2023-011,AUT160,autor_registrado_senado,,,,48,campo Autor do levantamento do Senado,Senado,high
+PET-2023-011,AUT162,coautor_signatario,,,,49,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT166,coautor_signatario,,,,50,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT168,coautor_signatario,,,,51,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT180,coautor_signatario,,,,52,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT186,coautor_signatario,,,,53,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT190,coautor_signatario,,,,54,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT191,coautor_signatario,,,,55,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT195,coautor_signatario,,,,56,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT198,coautor_signatario,,,,57,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2023-011,AUT200,coautor_signatario,,,,58,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT202,coautor_signatario,,,,59,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT204,coautor_signatario,,,,60,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT210,coautor_signatario,,,,61,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT212,coautor_signatario,,,,62,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT213,coautor_signatario,,,,63,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT215,coautor_signatario,,,,64,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT219,coautor_signatario,,,,65,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT220,coautor_signatario,,,,66,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT223,coautor_signatario,,,,67,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT227,coautor_signatario,,,,68,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT228,coautor_signatario,,,,69,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT231,coautor_signatario,,,,70,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT236,coautor_signatario,,,,71,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT243,coautor_signatario,,,,72,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT246,coautor_signatario,,,,73,qualificação no início da peça (p. 8),documento (extração automática),medium
+PET-2023-011,AUT250,coautor_signatario,,,,74,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT251,coautor_signatario,,,,75,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT263,coautor_signatario,,,,76,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT281,coautor_signatario,,,,77,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT285,coautor_signatario,,,,78,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-011,AUT294,coautor_signatario,,,,79,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT300,coautor_signatario,,,,80,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-011,AUT307,coautor_signatario,,,,81,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT311,coautor_signatario,,,,82,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2023-011,AUT314,coautor_signatario,,,,83,qualificação no início da peça (p. 6),documento (extração automática),medium
+PET-2023-013,AUT136,autor_signatario,,,,1,carta assinada 'CEO CitizenGO',documento (leitura assistida),high
+PET-2023-013,AUT136,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2024-002,AUT323,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura digital,documento (leitura assistida),high
+PET-2024-002,AUT323,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2024-004,AUT040,coautor_signatario,,,,1,qualificação p.1 (grafia 'TORRENS'),documento (leitura assistida),high
+PET-2024-004,AUT050,coautor_signatario,,,,2,qualificação p.1,documento (leitura assistida),high
+PET-2024-004,AUT204,autor_signatario,,,,3,qualificação p.1 'Os Deputados Federais MARCEL VAN HATTEM...',documento (leitura assistida),high
+PET-2024-004,AUT204,autor_registrado_senado,,,,3,campo Autor do levantamento do Senado,Senado,high
+PET-2024-004,AUT284,coautor_signatario,,,,4,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2024-004,AUT293,coautor_signatario,,,,5,qualificação p.1 ('os juristas SEBASTIÃO COELHO DA SILVA'),documento (leitura assistida),medium
+PET-2025-001,AUT108,autor_signatario,,,,1,carta-modelo 'missiva' datada de 02/05/2024,documento (leitura assistida),high
+PET-2025-001,AUT108,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-002,AUT087,autor_signatario,,TRUE,,1,carta-modelo 'missiva' datada de 03/05/2024 (Maringá),documento (leitura assistida),high
+PET-2025-002,AUT087,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-003,AUT039,autor_signatario,,TRUE,,1,carta-modelo 'missiva' datada de 03/05/2024 (Maringá),documento (leitura assistida),high
+PET-2025-003,AUT039,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-004,AUT010,autor_signatario,,TRUE,,1,qualificação p.1 e fecho (28/08/2024),documento (leitura assistida),high
+PET-2025-004,AUT010,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-005,AUT167,autor_signatario,,,,1,carta-modelo 'missiva' datada de 02/05/2024 em timbre com OAB/SP 164.329 e OAB/PR 38.030,documento (leitura assistida),high
+PET-2025-005,AUT167,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-006,AUT295,autor_signatario,,,,1,qualificação p.1 'OAB/RS sob nº8629',documento (leitura assistida),high
+PET-2025-006,AUT295,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-007,AUT028,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2025-007,AUT028,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-008,AUT152,autor_signatario,,,,1,ofício nº 0605/2025 (encaminha denúncia feita à PGR),documento (leitura assistida),high
+PET-2025-008,AUT152,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-009,AUT191,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2025-009,AUT191,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-009,AUT200,coautor_signatario,PL,,,2,qualificação p.1 'Senador da República (PL-ES)',documento (leitura assistida),high
+PET-2025-010,AUT243,autor_signatario,PL,TRUE,,1,qualificação p.1 e fecho 'DEPUTADO FEDERAL PL/MG' (13/05/2025),documento (leitura assistida),high
+PET-2025-010,AUT243,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-011,AUT050,autor_signatario,PL,,,1,qualificação p.1 'Deputada Federal pelo Partido Liberal de Santa Catarina – PL/SC',documento (leitura assistida),high
+PET-2025-011,AUT050,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-013,AUT046,coautor_signatario,,TRUE,,1,assinaturas eletrônicas 'Sen. Carlos Portinho',documento (leitura assistida),high
+PET-2025-013,AUT191,autor_signatario,,TRUE,,2,qualificação p.1 e assinaturas eletrônicas,documento (leitura assistida),high
+PET-2025-013,AUT191,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2025-013,AUT200,coautor_signatario,PL,TRUE,,3,qualificação p.1 e assinaturas eletrônicas,documento (leitura assistida),high
+PET-2025-014,AUT110,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2025-014,AUT110,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-015,AUT315,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura digital,documento (leitura assistida),high
+PET-2025-015,AUT315,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-016,AUT206,autor_signatario,,,,1,qualificação p.1 'Advogado OAB/ES n.º 19.186',documento (leitura assistida),high
+PET-2025-016,AUT206,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-017,AUT097,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2025-017,AUT097,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-018,AUT118,coautor_signatario,,,,1,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-018,AUT130,autor_signatario,,,,2,qualificação p.1 'Deputado Federal pelo Estado do Rio de Janeiro',documento (leitura assistida),high
+PET-2025-018,AUT130,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2025-018,AUT153,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-018,AUT282,coautor_signatario,,,,4,qualificação 'RODRIGO LUGLI (Rodrigo da Zaeli)... Deputado Federal pelo Estado de Mato Grosso',documento (leitura assistida),high
+PET-2025-018,AUT304,coautor_signatario,,,,5,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-019,AUT164,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2025-019,AUT164,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-020,AUT011,coautor_signatario,PL,,,1,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-020,AUT021,coautor_signatario,,,,2,qualificação no início da peça (p. 5),documento (extração automática),medium
+PET-2025-020,AUT027,coautor_signatario,PL,,,3,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2025-020,AUT034,coautor_signatario,,,,4,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-020,AUT048,coautor_signatario,PL,,,5,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2025-020,AUT061,coautor_signatario,PL,,,6,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-020,AUT064,coautor_signatario,,,,7,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-020,AUT075,coautor_signatario,PL,,,8,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-020,AUT088,coautor_signatario,,,,9,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2025-020,AUT094,coautor_signatario,PL,,,10,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2025-020,AUT098,coautor_signatario,,,,11,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-020,AUT099,coautor_signatario,PL,,,12,qualificação no início da peça (p. 5),documento (extração automática),medium
+PET-2025-020,AUT115,coautor_signatario,PL,,,13,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-020,AUT118,coautor_signatario,,,,14,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2025-020,AUT121,coautor_signatario,PSD,,,15,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-020,AUT123,coautor_signatario,,,,16,qualificação no início da peça (p. 5),documento (extração automática),medium
+PET-2025-020,AUT125,coautor_signatario,,,,17,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2025-020,AUT134,coautor_signatario,,,,18,qualificação no início da peça (p. 5),documento (extração automática),medium
+PET-2025-020,AUT162,coautor_signatario,PL,,,19,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-020,AUT166,coautor_signatario,,,,20,qualificação no início da peça (p. 5),documento (extração automática),medium
+PET-2025-020,AUT168,coautor_signatario,,,,21,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2025-020,AUT180,coautor_signatario,PL,,,22,qualificação no início da peça (p. 5),documento (extração automática),medium
+PET-2025-020,AUT186,coautor_signatario,,,,23,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-020,AUT196,coautor_signatario,,,,24,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2025-020,AUT198,coautor_signatario,,,,25,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2025-020,AUT204,coautor_signatario,,,,26,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-020,AUT210,coautor_signatario,PL,,,27,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2025-020,AUT219,coautor_signatario,,,,28,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2025-020,AUT231,coautor_signatario,PODEMOS,,,29,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2025-020,AUT241,coautor_signatario,UNIÃO,,,30,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-020,AUT243,autor_signatario,PL,TRUE,,31,qualificação p.1 'Deputado Federal PL/MG' e assinatura digital,documento (leitura assistida),high
+PET-2025-020,AUT243,autor_registrado_senado,,,,31,campo Autor do levantamento do Senado,Senado,high
+PET-2025-020,AUT251,coautor_signatario,PL,,,32,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2025-020,AUT281,coautor_signatario,PL,,,33,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-020,AUT304,coautor_signatario,PL,,,34,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-020,AUT311,coautor_signatario,PL,,,35,qualificação no início da peça (p. 4),documento (extração automática),medium
+PET-2025-020,AUT313,coautor_signatario,UNIÃO,,,36,qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2025-021,AUT007,autor_signatario,,TRUE,,1,qualificação p.1 e fecho (Paiçandu),documento (leitura assistida),high
+PET-2025-021,AUT007,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-022,AUT007,autor_signatario,,TRUE,,1,qualificação p.1 e fecho (Paiçandu),documento (leitura assistida),high
+PET-2025-022,AUT007,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-023,AUT007,autor_signatario,,TRUE,,1,qualificação p.1 e fecho (Paiçandu),documento (leitura assistida),high
+PET-2025-023,AUT007,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-024,AUT007,autor_signatario,,TRUE,,1,qualificação p.1 e fecho (Paiçandu),documento (leitura assistida),high
+PET-2025-024,AUT007,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-025,AUT007,autor_signatario,,TRUE,,1,qualificação p.1 e fecho (Paiçandu),documento (leitura assistida),high
+PET-2025-025,AUT007,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-026,AUT170,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2025-026,AUT170,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-027,AUT144,autor_signatario,,TRUE,,1,qualificação p.1,documento (leitura assistida),high
+PET-2025-027,AUT144,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-028,AUT244,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2025-028,AUT244,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-029,AUT010,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura eletrônica,documento (leitura assistida),high
+PET-2025-029,AUT010,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-030,AUT258,autor_signatario,,TRUE,,1,qualificação p.1 'advogado... por si' e assinatura Clicksign,documento (leitura assistida),high
+PET-2025-030,AUT258,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-031,AUT071,autor_signatario,,TRUE,,1,'Petição popular' e assinatura gov.br,documento (leitura assistida),high
+PET-2025-031,AUT071,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-032,AUT031,coautor_signatario,REPUBLICANOS,,,1,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-032,AUT112,coautor_signatario,PSDB,,,2,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-032,AUT145,coautor_signatario,,,,3,qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2025-032,AUT160,coautor_signatario,PL,,,4,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-032,AUT191,autor_signatario,,,,5,qualificação p.1,documento (leitura assistida),high
+PET-2025-032,AUT191,autor_registrado_senado,,,,5,campo Autor do levantamento do Senado,Senado,high
+PET-2025-032,AUT200,coautor_signatario,PL,,,6,qualificação p.1 '(PL-ES)',documento (leitura assistida),high
+PET-2025-032,AUT220,coautor_signatario,PL,,,7,qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2025-033,AUT079,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2025-033,AUT079,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-034,AUT081,autor_signatario,,,,1,qualificação p.1 e fecho 'Representante',documento (leitura assistida),high
+PET-2025-034,AUT081,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-035,AUT010,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2025-035,AUT010,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-036,AUT070,autor_signatario,,,,1,campo Autor do Senado (peça de 1 página sem corpo legível),Senado,medium
+PET-2025-036,AUT070,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-037,AUT084,autor_signatario,,TRUE,,1,qualificação p.1 e fecho OAB/DF 15.347,documento (leitura assistida),high
+PET-2025-037,AUT084,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-038,AUT283,autor_signatario,,TRUE,,1,qualificação p.1 e fecho p.25,documento (leitura assistida),high
+PET-2025-038,AUT283,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-039,AUT063,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura,documento (leitura assistida),high
+PET-2025-039,AUT063,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2025-039,AUT191,coautor_signatario,,TRUE,,2,qualificação e assinatura,documento (leitura assistida),high
+PET-2025-039,AUT200,coautor_signatario,,TRUE,,3,qualificação e assinatura digital,documento (leitura assistida),high
+PET-2026-001,AUT127,autor_signatario,,,,1,qualificação 'Eu HAMILTON LUIZ DA SILVA',documento (leitura assistida),high
+PET-2026-001,AUT127,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-002,AUT169,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura gov.br,documento (leitura assistida),high
+PET-2026-002,AUT169,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-004,AUT133,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2026-004,AUT133,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-005,AUT230,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2026-005,AUT230,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-007,AUT010,autor_signatario,,TRUE,,1,qualificação p.1 e fecho,documento (leitura assistida),high
+PET-2026-007,AUT010,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-008,AUT209,autor_signatario,,,,1,qualificação p.1,documento (leitura assistida),high
+PET-2026-008,AUT209,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-009,AUT096,coautor_signatario,,TRUE,,1,qualificação e juntada,documento (leitura assistida),high
+PET-2026-009,AUT096,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-009,AUT218,autor_signatario,,TRUE,,2,qualificação p.1 (mesma epígrafe da PET 7/2018),documento (leitura assistida),high
+PET-2026-009,AUT218,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2026-010,AUT010,coautor_signatario,PL,,,1,lista de assinaturas com partido (p. 21): Dep. Bibo Nunes (PL/RS),documento (extração automática),medium
+PET-2026-010,AUT011,coautor_signatario,PL,,,2,lista de assinaturas com partido (p. 21): Dep. Capitão Alden (PL/BA),documento (extração automática),medium
+PET-2026-010,AUT022,coautor_signatario,REPUBLICANOS,,,3,lista de assinaturas com partido (p. 21): Dep. Aluisio Mendes (REPUBLIC/MA),documento (extração automática),medium
+PET-2026-010,AUT048,autor_signatario,PL,TRUE,,4,campo Autor do Senado e lista de assinaturas 'Carlos Jordy (PL/RJ)',documento (leitura assistida),high
+PET-2026-010,AUT048,autor_registrado_senado,,,,4,campo Autor do levantamento do Senado,Senado,high
+PET-2026-010,AUT050,coautor_signatario,PL,,,5,lista de assinaturas com partido (p. 21): Dep. Caroline de Toni (PL/SC),documento (extração automática),medium
+PET-2026-010,AUT056,coautor_signatario,PP,,,6,lista de assinaturas com partido (p. 21): Dep. Clarissa Tércio (PP/PE),documento (extração automática),medium
+PET-2026-010,AUT061,coautor_signatario,PL,,,7,lista de assinaturas com partido (p. 21): Dep. Coronel Fernanda (PL/MT),documento (extração automática),medium
+PET-2026-010,AUT064,coautor_signatario,PL,,,8,lista de assinaturas com partido (p. 21): Dep. Daniel Freitas (PL/SC),documento (extração automática),medium
+PET-2026-010,AUT068,coautor_signatario,PSDB,,,9,lista de assinaturas com partido (p. 21): Dep. Daniel Trzeciak (PSDB/RS),documento (extração automática),medium
+PET-2026-010,AUT072,coautor_signatario,PL,,,10,lista de assinaturas com partido (p. 21): Dep. Delegado Caveira (PL/PA),documento (extração automática),medium
+PET-2026-010,AUT073,coautor_signatario,PP,,,11,lista de assinaturas com partido (p. 21): Dep. Delegado Fabio Costa (PP/AL),documento (extração automática),medium
+PET-2026-010,AUT074,coautor_signatario,REPUBLICANOS,,,12,lista de assinaturas com partido (p. 21): Dep. Diego Garcia (REPUBLIC/PR),documento (extração automática),medium
+PET-2026-010,AUT076,coautor_signatario,PRD,,,13,lista de assinaturas com partido (p. 21): Dep. Dr. Frederico (PRD/MG),documento (extração automática),medium
+PET-2026-010,AUT121,coautor_signatario,PL,,,14,lista de assinaturas com partido (p. 21): Dep. Sargento Fahur (PL/PR),documento (extração automática),medium
+PET-2026-010,AUT123,coautor_signatario,PL,,,15,lista de assinaturas com partido (p. 21): Dep. Gilvan da Federal (PL/ES),documento (extração automática),medium
+PET-2026-010,AUT125,coautor_signatario,PL,,,16,lista de assinaturas com partido (p. 21): Dep. Gustavo Gayer (PL/GO),documento (extração automática),medium
+PET-2026-010,AUT192,coautor_signatario,PSD,,,17,lista de assinaturas com partido (p. 21): Dep. Luisa Canziani (PSD/PR),documento (extração automática),medium
+PET-2026-010,AUT198,coautor_signatario,PL,,,18,lista de assinaturas com partido (p. 21): Dep. Luiz Philippe de Orleans e Bra (PL/SP),documento (extração automática),medium
+PET-2026-010,AUT210,coautor_signatario,PL,,,19,lista de assinaturas com partido (p. 21): Dep. Marcelo Moraes (PL/RS),documento (extração automática),medium
+PET-2026-010,AUT227,coautor_signatario,PL,,,20,lista de assinaturas com partido (p. 21): Dep. Mario Frias (PL/SP),documento (extração automática),medium
+PET-2026-010,AUT231,coautor_signatario,PL,,,21,lista de assinaturas com partido (p. 21): Dep. Mauricio Marcon (PL/RS),documento (extração automática),medium
+PET-2026-010,AUT251,coautor_signatario,PL,,,22,lista de assinaturas com partido (p. 21): Dep. Delegado Paulo Bilynskyj (PL/SP),documento (extração automática),medium
+PET-2026-010,AUT259,coautor_signatario,PP,,,23,lista de assinaturas com partido (p. 22): Dep. Pedro Westphalen (PP/RS),documento (extração automática),medium
+PET-2026-010,AUT263,coautor_signatario,MDB,,,24,lista de assinaturas com partido (p. 21): Dep. Pezenti (MDB/SC),documento (extração automática),medium
+PET-2026-010,AUT267,coautor_signatario,PSD,,,25,lista de assinaturas com partido (p. 21): Dep. Reinhold Stephanes (PSD/PR),documento (extração automática),medium
+PET-2026-010,AUT277,coautor_signatario,PL,,,26,lista de assinaturas com partido (p. 21): Dep. Roberta Roma (PL/BA),documento (extração automática),medium
+PET-2026-010,AUT281,coautor_signatario,PL,,,27,lista de assinaturas com partido (p. 21): Dep. Rodolfo Nogueira (PL/MS),documento (extração automática),medium
+PET-2026-010,AUT291,coautor_signatario,PL,,,28,lista de assinaturas com partido (p. 21): Dep. Sargento Gonçalves (PL/RN),documento (extração automática),medium
+PET-2026-010,AUT301,coautor_signatario,PL,,,29,lista de assinaturas com partido (p. 21): Dep. Silvio Antonio (PL/MA),documento (extração automática),medium
+PET-2026-010,AUT311,coautor_signatario,PL,,,30,lista de assinaturas com partido (p. 21): Dep. Sanderson (PL/RS),documento (extração automática),medium
+PET-2026-010,AUT324,coautor_signatario,PL,,,31,lista de assinaturas com partido (p. 21): Dep. Zé Trovão (PL/SC),documento (extração automática),medium
+PET-2026-011,AUT118,autor_signatario,PL,TRUE,,1,qualificação p.1 e fecho '(Deputado Federal - PL-PB)',documento (leitura assistida),high
+PET-2026-011,AUT118,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-012,AUT316,autor_signatario,,TRUE,,1,qualificação p.1 e fecho OAB/SP 392.366,documento (leitura assistida),high
+PET-2026-012,AUT316,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-013,AUT309,autor_signatario,,,,1,"ofício p.1-2 assinado por 'Deputado Delegado', vice-presidente da Comissão de Segurança; nome pelo campo Autor do Senado",documento (leitura assistida),medium
+PET-2026-013,AUT309,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-015,AUT312,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura gov.br,documento (leitura assistida),high
+PET-2026-015,AUT312,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-017,AUT007,autor_signatario,,TRUE,,1,qualificação p.1 e fecho (Paiçandu),documento (leitura assistida),high
+PET-2026-017,AUT007,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-018,AUT007,autor_signatario,,TRUE,,1,qualificação p.1 e fecho (Paiçandu),documento (leitura assistida),high
+PET-2026-018,AUT007,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-019,AUT044,autor_signatario,PSD,TRUE,,1,"timbre do gabinete, fecho p.14 ('Senador da República, PSD/MG') e assinatura eletrônica",documento (leitura assistida),high
+PET-2026-019,AUT044,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT031,coautor_signatario,,,,1,"qualificação p.2 ('Senador(a) da República'); Ofício 493/2026 de apoio, p.263-295",documento (leitura assistida),high
+PET-2026-020,AUT031,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT040,coautor_signatario,,,,2,qualificação p.2 ('Deputada Federal'),documento (leitura assistida),high
+PET-2026-020,AUT040,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT059,coautor_signatario,,,,3,"qualificação p.2 ('Senador(a) da República'); Ofício 493/2026 de apoio, p.263-295",documento (leitura assistida),high
+PET-2026-020,AUT059,autor_registrado_senado,,,,3,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT063,autor_signatario,,,,4,"qualificação p.1 ('Senador(a) da República'); Ofício 493/2026 de apoio, p.263-295",documento (leitura assistida),high
+PET-2026-020,AUT063,autor_registrado_senado,,,,4,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT132,coautor_signatario,,,,5,qualificação p.2 descreve 'Senador da República'; o Senado registra 'Cidadão Hermes Artur Klann' (divergência não resolvida),documento (leitura assistida),medium
+PET-2026-020,AUT132,autor_registrado_senado,,,,5,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT145,coautor_signatario,,,,6,"qualificação p.3 ('Senador(a) da República'); Ofício 493/2026 de apoio, p.263-295",documento (leitura assistida),high
+PET-2026-020,AUT145,autor_registrado_senado,,,,6,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT165,coautor_signatario,,,,7,"qualificação p.2 ('Senador(a) da República'); Ofício 493/2026 de apoio, p.263-295",documento (leitura assistida),high
+PET-2026-020,AUT165,autor_registrado_senado,,,,7,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT174,autor_registrado_senado,,,,8,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT190,coautor_signatario,,,,9,"qualificação p.3 ('Senador(a) da República'); Ofício 493/2026 de apoio, p.263-295",documento (leitura assistida),high
+PET-2026-020,AUT190,autor_registrado_senado,,,,9,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT200,coautor_signatario,,,,10,"qualificação p.2 ('Senador(a) da República'); Ofício 493/2026 de apoio, p.263-295",documento (leitura assistida),high
+PET-2026-020,AUT200,autor_registrado_senado,,,,10,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT220,coautor_signatario,,,,11,"qualificação p.3 ('Senador(a) da República'); Ofício 493/2026 de apoio, p.263-295",documento (leitura assistida),high
+PET-2026-020,AUT220,autor_registrado_senado,,,,11,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT266,coautor_signatario,,,,12,"qualificação p.1 ('Senador(a) da República'); Ofício 493/2026 de apoio, p.263-295",documento (leitura assistida),high
+PET-2026-020,AUT266,autor_registrado_senado,,,,12,campo Autor do levantamento do Senado,Senado,high
+PET-2026-020,AUT320,coautor_signatario,,,,13,"qualificação p.2 ('Senador(a) da República'); Ofício 493/2026 de apoio, p.263-295",documento (leitura assistida),high
+PET-2026-020,AUT320,autor_registrado_senado,,,,13,campo Autor do levantamento do Senado,Senado,high
+PET-2026-022,AUT140,autor_signatario,,,,1,qualificação p.1 ('cidadão no pleno exercício de seus direitos políticos'),documento (leitura assistida),high
+PET-2026-022,AUT140,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-023,AUT273,autor_signatario,,TRUE,,1,"fecho p.4 (Salvador-BA, 02/09/2026) e assinatura digital",documento (leitura assistida),high
+PET-2026-023,AUT273,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-024,AUT002,autor_signatario,,TRUE,,1,qualificação p.1 (bacharel em Ciências Jurídicas) e assinatura digital p.27 (Luís Eduardo Magalhães-BA),documento (leitura assistida),high
+PET-2026-024,AUT002,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-025,AUT268,autor_signatario,,TRUE,,1,"qualificação p.1 (empresário) e assinatura digital p.6; mesmo texto-base da PET 26/2026, com alvo Dias Toffoli",documento (leitura assistida),high
+PET-2026-025,AUT268,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-026,AUT268,autor_signatario,,TRUE,,1,"qualificação p.1 (empresário) e assinatura digital p.6; mesmo texto-base da PET 25/2026, com alvo Alexandre de Moraes",documento (leitura assistida),high
+PET-2026-026,AUT268,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-027,AUT100,autor_signatario,,TRUE,,1,timbre e qualificação p.1 (OAB/GO 63.589); fecho p.11 (Pires do Rio-GO),documento (leitura assistida),high
+PET-2026-027,AUT100,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-028,AUT042,autor_signatario,,,,1,qualificação p.1 ('DENUNCIANTE: Caio Ramos do Nascimento'),documento (leitura assistida),high
+PET-2026-028,AUT042,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-029,AUT155,autor_signatario,,,,1,qualificação p.1 (OAB/BA 90.037); p.4: comparece 'na qualidade de cidadão',documento (leitura assistida),high
+PET-2026-029,AUT155,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-030,AUT005,autor_signatario,,TRUE,,1,qualificação p.2 (OAB/RS 90.628); fecho p.15 (Cachoeirinha-RS),documento (leitura assistida),high
+PET-2026-030,AUT005,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-031,AUT157,autor_signatario,,TRUE,,1,qualificação p.1 e fecho p.16 (OAB/PR 53.927),documento (leitura assistida),high
+PET-2026-031,AUT157,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-032,AUT272,autor_signatario,,TRUE,,1,qualificação p.1 e assinatura p.5,documento (leitura assistida),high
+PET-2026-032,AUT272,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-033,AUT091,autor_signatario,,,,1,"qualificação p.1 (OAB/DF, número ilegível)",documento (leitura assistida),high
+PET-2026-033,AUT091,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-034,AUT177,autor_signatario,,TRUE,,1,"qualificação p.1 ('advogado ... OAB/PI 15.490, atuando em nome próprio') e fecho","documento (leitura assistida, versão 6)",high
+PET-2026-034,AUT177,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-035,AUT025,autor_signatario,,TRUE,,1,qualificação p.1 ('vereadora no Município de São Paulo'); partido não declarado na peça,"documento (leitura assistida, versão 6)",high
+PET-2026-035,AUT025,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-036,AUT141,autor_signatario,,TRUE,,1,"qualificação p.1 ('IVAN PEREIRA DE SOUZA DUARTE, brasileiro, casado, advogado ... na qualidade de denunciante'); mesma denúncia da PET 37/2026","documento (leitura assistida, versão 6)",high
+PET-2026-036,AUT141,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-037,AUT141,autor_signatario,,TRUE,,1,"qualificação p.1 ('advogado ... na qualidade de denunciante'); OAB/DF 76.470 no fecho da PET 54/2026, do mesmo autor","documento (leitura assistida, versão 6)",high
+PET-2026-037,AUT141,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-038,AUT084,autor_signatario,,TRUE,,1,"qualificação p.1 ('advogado, inscrito na OAB/DF sob o nº 15.347') e fecho","documento (leitura assistida, versão 6)",high
+PET-2026-038,AUT084,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-039,AUT310,autor_signatario,,TRUE,,1,"qualificação p.1 e fecho ('Indaial/SC, 3 de setembro de 2026 ... Denunciante')","documento (leitura assistida, versão 6)",high
+PET-2026-039,AUT310,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-040,AUT067,autor_signatario,,TRUE,,1,qualificação p.1 ('DENUNCIANTE: Daniel Santos Lindner'),"documento (leitura assistida, versão 6)",high
+PET-2026-040,AUT067,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-041,AUT310,autor_signatario,,TRUE,,1,"qualificação p.1 e fecho ('Indaial/SC, 3 de setembro de 2026')","documento (leitura assistida, versão 6)",high
+PET-2026-041,AUT310,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-042,AUT224,autor_signatario,,TRUE,,1,qualificação p.1 ('advogada'; timbre 'Marília Rossini Advocacia OAB/RS 13.090'),"documento (leitura assistida, versão 6)",high
+PET-2026-042,AUT224,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-043,AUT207,autor_signatario,,TRUE,,1,qualificação p.1 ('músico') e assinatura digital p.3,"documento (leitura assistida, versão 6)",high
+PET-2026-043,AUT207,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-046,AUT091,autor_signatario,,TRUE,,1,mesmo denunciante da PET 33/2026 (advogado em causa própria); qualificação p.1,"documento (leitura assistida, versão 6)",high
+PET-2026-046,AUT091,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-047,AUT149,autor_signatario,,TRUE,,1,"qualificação p.1 ('produtor rural, advogado inscrito na OAB/SC 21.560 e OAB/BA 70.864'), por procurador","documento (leitura assistida, versão 6)",high
+PET-2026-047,AUT149,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-047,AUT264,autor_signatario,,TRUE,,2,"qualificação p.1 ('servidor público estadual'), por procurador","documento (leitura assistida, versão 6)",high
+PET-2026-047,AUT264,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2026-048,AUT296,autor_signatario,,TRUE,,1,"qualificação p.1 ('advogado, inscrito na OAB/SP sob nº 227.726 ... na qualidade de cidadão') e fecho","documento (leitura assistida, versão 6)",high
+PET-2026-048,AUT296,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-050,AUT254,autor_signatario,SOLIDARIEDADE,TRUE,,1,"qualificação p.1 e fecho ('Presidente Nacional do Solidariedade, Deputado Federal'); Senado: Paulinho da Força (SOLIDARIEDADE/SP)","documento (leitura assistida, versão 6)",high
+PET-2026-050,AUT254,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-051,AUT254,autor_signatario,SOLIDARIEDADE,TRUE,,1,"qualificação p.1 ('PAULO PEREIRA DA SILVA ... Deputado Federal, Presidente Nacional do Partido Solidariedade') e fecho","documento (leitura assistida, versão 6)",high
+PET-2026-051,AUT254,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-052,AUT224,autor_signatario,,TRUE,,1,"qualificação p.1 ('DENUNCIANTE: MARÍLIA GIORDANI ROSSINI, brasileira, solteira, advogada'); OAB/RS 13.090 no timbre da PET 42/2026, da mesma autora","documento (leitura assistida, versão 6)",high
+PET-2026-052,AUT224,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-053,AUT254,autor_signatario,SOLIDARIEDADE,TRUE,,1,"qualificação p.1 e fecho ('Presidente Nacional do Solidariedade, Deputado Federal')","documento (leitura assistida, versão 6)",high
+PET-2026-053,AUT254,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-054,AUT141,autor_signatario,,TRUE,,1,qualificação p.1 ('OAB/DF 76.470') e fecho,"documento (leitura assistida, versão 6)",high
+PET-2026-054,AUT141,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-055,AUT014,autor_signatario,MDB,TRUE,,1,qualificação p.1 ('Senador da República') e assinatura eletrônica,"documento (leitura assistida, versão 6)",high
+PET-2026-055,AUT014,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT006,coautor_signatario,REPUBLICANOS,TRUE,,1,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT006,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT014,autor_signatario,MDB,TRUE,,2,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT014,autor_registrado_senado,,,,2,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT031,coautor_signatario,REPUBLICANOS,TRUE,,3,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT031,autor_registrado_senado,,,,3,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT044,coautor_signatario,PSD,TRUE,,4,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT044,autor_registrado_senado,,,,4,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT059,coautor_signatario,REPUBLICANOS,TRUE,,5,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT059,autor_registrado_senado,,,,5,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT063,coautor_signatario,REPUBLICANOS,TRUE,,6,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT063,autor_registrado_senado,,,,6,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT077,coautor_signatario,PODEMOS,TRUE,,7,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT077,autor_registrado_senado,,,,7,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT083,coautor_signatario,PL,TRUE,,8,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT083,autor_registrado_senado,,,,8,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT095,coautor_signatario,PP,TRUE,,9,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT095,autor_registrado_senado,,,,9,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT109,coautor_signatario,PSB,TRUE,,10,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT109,autor_registrado_senado,,,,10,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT143,coautor_signatario,MDB,TRUE,,11,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT143,autor_registrado_senado,,,,11,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT158,coautor_signatario,PSB,TRUE,,12,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT158,autor_registrado_senado,,,,12,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT160,coautor_signatario,PL,TRUE,,13,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT160,autor_registrado_senado,,,,13,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT165,coautor_signatario,PODEMOS,TRUE,,14,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT165,autor_registrado_senado,,,,14,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT174,coautor_signatario,PP,TRUE,,15,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT174,autor_registrado_senado,,,,15,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT179,coautor_signatario,PDT,TRUE,,16,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT179,autor_registrado_senado,,,,16,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT190,coautor_signatario,PP,TRUE,,17,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT190,autor_registrado_senado,,,,17,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT200,coautor_signatario,PL,TRUE,,18,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT200,autor_registrado_senado,,,,18,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT203,coautor_signatario,PSD,TRUE,,19,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT203,autor_registrado_senado,,,,19,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT213,coautor_signatario,PL,TRUE,,20,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT213,autor_registrado_senado,,,,20,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT220,coautor_signatario,PL,TRUE,,21,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT220,autor_registrado_senado,,,,21,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT222,coautor_signatario,PL,TRUE,,22,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT222,autor_registrado_senado,,,,22,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT245,coautor_signatario,PSDB,TRUE,,23,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT245,autor_registrado_senado,,,,23,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT261,coautor_signatario,UNIÃO,TRUE,,24,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT261,autor_registrado_senado,,,,24,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT266,coautor_signatario,PSDB,TRUE,,25,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT266,autor_registrado_senado,,,,25,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT305,coautor_signatario,PP,TRUE,,26,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT305,autor_registrado_senado,,,,26,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT317,coautor_signatario,PSD,TRUE,,27,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT317,autor_registrado_senado,,,,27,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT319,coautor_signatario,PL,TRUE,,28,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT319,autor_registrado_senado,,,,28,campo Autor do levantamento do Senado,Senado,high
+PET-2026-056,AUT320,coautor_signatario,PL,TRUE,,29,assinatura eletrônica 'Sen. Alessandro Vieira e outros' na denúncia (p.3-25) e no ofício de apoio de 03/09/2026 (p.1-2); lista e siglas: API de dados abertos do Senado,"documento (leitura assistida, versão 6)",high
+PET-2026-056,AUT320,autor_registrado_senado,,,,29,campo Autor do levantamento do Senado,Senado,high
+PET-2026-057,AUT191,autor_signatario,,TRUE,,1,qualificação p.1 ('Senador da República') e fecho ('Senador LUIS EDUARDO GRANGEIRO GIRAO'); o Senado registra o autor como cidadão,"documento (leitura assistida, versão 6)",high
+PET-2026-057,AUT191,autor_registrado_senado,,,,1,campo Autor do levantamento do Senado,Senado,high

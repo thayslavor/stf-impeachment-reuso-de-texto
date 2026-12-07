@@ -1,0 +1,125 @@
+doc_id,lawyer_id,role,evidence,evidence_source,confidence
+PET-2018-003,ADV017,em causa própria,fecho 'OAB/AC 4612',documento (leitura assistida),high
+PET-2018-006,ADV018,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2018-006,ADV045,em causa própria (coautor),qualificação p.1,documento (leitura assistida),high
+PET-2018-006,ADV007,em causa própria (coautora),qualificação p.1,documento (leitura assistida),high
+PET-2018-006,ADV048,em causa própria (coautor),qualificação p.1,documento (leitura assistida),high
+PET-2018-007,ADV048,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2018-007,ADV007,em causa própria (coautora),qualificação p.1,documento (leitura assistida),high
+PET-2018-007,ADV005,em causa própria (coautora),qualificação p.2,documento (leitura assistida),high
+PET-2018-009,ADV064,em causa própria,fecho,documento (leitura assistida),high
+PET-2018-010,ADV053,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2018-010,ADV001,em causa própria (coautora),qualificação p.1,documento (leitura assistida),high
+PET-2018-010,ADV047,em causa própria (coautor),qualificação p.1,documento (leitura assistida),high
+PET-2018-010,ADV038,em causa própria (coautora),qualificação p.1,documento (leitura assistida),high
+PET-2018-010,ADV036,em causa própria (coautor),qualificação p.1,documento (leitura assistida),high
+PET-2018-010,ADV037,em causa própria (coautor); endereço para intimações,qualificação p.1,documento (leitura assistida),high
+PET-2019-002,ADV053,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2019-002,ADV037,signatário no fecho,fecho,documento (leitura assistida),medium
+PET-2019-002,ADV036,signatário no fecho,fecho,documento (leitura assistida),medium
+PET-2019-003,ADV064,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2019-003,ADV053,em causa própria (coautor),fecho,documento (leitura assistida),high
+PET-2019-004,ADV021,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2019-005,ADV064,em causa própria,fecho,documento (leitura assistida),high
+PET-2019-014,ADV053,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2019-018,ADV064,em causa própria,fecho,documento (leitura assistida),high
+PET-2019-021,ADV031,José Aleksandro da Silva,'neste ato representado pela advogada' e fecho,documento (leitura assistida),high
+PET-2020-010,ADV042,em causa própria (coautor),qualificação,documento (leitura assistida),medium
+PET-2020-010,ADV069,Roberto Jefferson / PTB (envio da peça),e-mail de encaminhamento à Presidência do Senado (p.1),documento (leitura assistida),low
+PET-2020-012,ADV054,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2021-005,ADV042,em causa própria (coautor),qualificação p.1,documento (leitura assistida),medium
+PET-2021-006,ADV041,em causa própria e pela AAEERJ,qualificação p.1,documento (leitura assistida),high
+PET-2021-006,ADV063,em causa própria (coautor),qualificação p.1,documento (leitura assistida),medium
+PET-2021-008,ADV042,em causa própria (coautor),qualificação p.1,documento (leitura assistida),medium
+PET-2021-011,ADV051,em causa própria,assinatura OAB/SP 261.515,documento (leitura assistida),high
+PET-2021-013,ADV065,não determinado,anexo 'oab df rubens' e 'advogado regularmente inscrito na OAB/DF 58665',documento (leitura assistida),low
+PET-2021-017,ADV042,em causa própria (coautor),qualificação p.1,documento (leitura assistida),medium
+PET-2021-018,ADV055,primeiro denunciante (por procuração) e em causa própria,'atuando em causa própria e por procuração',documento (leitura assistida),high
+PET-2021-019,ADV054,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2021-019,ADV043,Oduwaldo de Souza Calixto,'por si e seu advogado signatário' e fecho OAB/PR 85.263,documento (leitura assistida),high
+PET-2021-022,ADV054,em causa própria,fecho,documento (leitura assistida),high
+PET-2021-023,ADV054,em causa própria,fecho,documento (leitura assistida),high
+PET-2021-024,ADV054,em causa própria,fecho,documento (leitura assistida),high
+PET-2021-026,ADV071,em causa própria,qualificação p.1,documento (leitura assistida),medium
+PET-2022-005,ADV055,Daniel Lúcio da Silveira,"'Este advogado que ao final assina, patrono do sr. DANIEL LÚCIO DA SILVEIRA' e fecho OAB DF 64.817 e GO 57.637",documento (leitura assistida),high
+PET-2022-007,ADV032,em causa própria,OAB/DF 36260 no texto,documento (leitura assistida),medium
+PET-2022-008,ADV056,em causa própria,qualificação (i),documento (leitura assistida),high
+PET-2022-008,ADV010,em causa própria (coautor),qualificação (ii),documento (leitura assistida),high
+PET-2022-008,ADV019,em causa própria (coautora),qualificação com OAB/PE 27794,documento (leitura assistida),medium
+PET-2022-008,ADV055,em causa própria (coautor),qualificação,documento (leitura assistida),medium
+PET-2022-009,ADV057,em causa própria,fecho,documento (leitura assistida),high
+PET-2023-001,ADV010,em causa própria,qualificação (1),documento (leitura assistida),high
+PET-2023-001,ADV055,em causa própria (coautor),qualificação (2),documento (leitura assistida),high
+PET-2023-001,ADV039,em causa própria (coautora),qualificação (3),documento (leitura assistida),high
+PET-2023-001,ADV056,em causa própria (coautor),qualificação (4),documento (leitura assistida),high
+PET-2023-001,ADV009,em causa própria (coautora),qualificação (5),documento (leitura assistida),high
+PET-2023-001,ADV046,em causa própria (coautor),qualificação (6),documento (leitura assistida),medium
+PET-2023-003,ADV004,em causa própria,fecho,documento (leitura assistida),high
+PET-2023-005,ADV056,em causa própria,qualificação (1),documento (leitura assistida),high
+PET-2023-005,ADV039,em causa própria (coautora),qualificação (2),documento (leitura assistida),high
+PET-2023-005,ADV055,em causa própria (coautor),qualificação (3),documento (leitura assistida),high
+PET-2023-005,ADV009,em causa própria (coautora),lista de qualificação,documento (leitura assistida),medium
+PET-2023-005,ADV010,em causa própria (coautor),lista de qualificação,documento (leitura assistida),medium
+PET-2023-005,ADV046,em causa própria (coautor),lista de qualificação,documento (leitura assistida),medium
+PET-2023-008,ADV025,Kelmon Luís da Silva Souza (procuração),'por intermédio de seus causídicos' e fecho OAB/PB 10705,documento (leitura assistida),high
+PET-2025-005,ADV028,em causa própria,timbre,documento (leitura assistida),medium
+PET-2025-006,ADV066,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2025-016,ADV044,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2025-026,ADV030,em causa própria,OAB/SP 107.595,documento (leitura assistida),medium
+PET-2025-028,ADV054,em causa própria,fecho,documento (leitura assistida),high
+PET-2025-028,ADV006,Oduwaldo de Souza Calixto,fecho 'Caroline Marques Telles OAB/PR',documento (leitura assistida),high
+PET-2025-033,ADV060,Edmundo Berçot Junior (p.p.),timbre e fecho 'P.p. - Ricardo Baptista — adv. OAB/SP 89.908',documento (leitura assistida),high
+PET-2025-034,ADV055,Eduardo de Oliveira Tagliaferro (procuração),fecho '(assinado eletronicamente) PAULO CÉSAR RODRIGUES DE FARIA Advogado – GO 57.637 (representado por procuração anexa)',documento (leitura assistida),high
+PET-2025-037,ADV012,em causa própria,fecho,documento (leitura assistida),high
+PET-2026-009,ADV048,em causa própria,timbre,documento (leitura assistida),high
+PET-2026-012,ADV070,em causa própria,fecho,documento (leitura assistida),high
+PET-2018-004,ADV053,em causa própria (coautor),qualificação p.1,documento (leitura assistida),high
+PET-2018-004,ADV040,em causa própria (coautor),qualificação p.1,documento (leitura assistida),high
+PET-2019-007,ADV053,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2019-014,ADV040,não determinado (timbre na p.1),timbre 'LuísCarlosCrema Advogados' na p.1,documento (leitura assistida),low
+PET-2022-004,ADV022,em causa própria,timbre 'ILDO MIOLA JUNIOR ADVOGADO',documento (leitura assistida),medium
+PET-2019-008,ADV050,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2019-012,ADV051,advogado,timbre repetido nas páginas da petição: 'Mauricio dos Santos Pereira - OAB/SP 261.515 ... TIVEP advogados' (removido do texto limpo como cabeçalho; localizado na auditoria assistida),auditoria assistida (IA),medium
+PET-2001-014,ADV011,Laudemiro Ribeiro de Souza,capa do Senado ('representado pelo advogado Delmiro Aparecido Gouveia'),documento (leitura assistida),medium
+PET-2005-013,ADV033,Lúcio Barboza dos Santos,assinatura no fecho ('OAB/RJ 75.754'),documento (leitura assistida),medium
+PET-2016-001,ADV064,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2016-005,ADV048,em causa própria,qualificação p.1 ('advogado ... Seccional de Santa Catarina'); fecho com OAB/SC 32.913,documento (leitura assistida),medium
+PET-2016-015,ADV048,em causa própria,qualificação p.1 e rodapé do escritório (Taió-SC),documento (leitura assistida),medium
+PET-2017-004,ADV048,em causa própria,qualificação p.1 ('advogado regularmente inscrito na Ordem dos Advogados do Brasil'),documento (leitura assistida),medium
+PET-2016-013,ADV015,em causa própria,fecho,documento (leitura assistida),medium
+PET-2017-003,ADV029,Alexandre Frota de Andrade,assinatura no fecho ('OAB/RS 24227'),documento (leitura assistida),medium
+PET-2017-010,ADV058,em causa própria,qualificação p.1,documento (leitura assistida),medium
+PET-2019-013,ADV040,em causa própria (coautor),qualificação p.1,documento (leitura assistida),high
+PET-2019-016,ADV052,em causa própria (coautor),qualificação p.1,documento (leitura assistida),high
+PET-2020-009,ADV016,Anfrísio Gomes Ferreira,"qualificação p.3 ('subscrevendo, ainda esta petição, o advogado')",documento (leitura assistida),high
+PET-2021-021,ADV054,em causa própria,fecho p.31,documento (leitura assistida),high
+PET-2022-003,ADV056,em causa própria,fecho p.39,documento (leitura assistida),high
+PET-2025-038,ADV061,em causa própria,fecho p.25,documento (leitura assistida),high
+PET-2026-027,ADV014,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2026-029,ADV026,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2026-031,ADV027,em causa própria,fecho p.16,documento (leitura assistida),high
+PET-2026-033,ADV013,em causa própria,qualificação p.1,documento (leitura assistida),high
+PET-2026-034,ADV034,em causa própria,"qualificação p.1 ('advogado ... OAB/PI 15.490, atuando em nome próprio') e fecho","documento (leitura assistida, versão 6)",high
+PET-2026-036,ADV023,em causa própria,"qualificação p.1 ('IVAN PEREIRA DE SOUZA DUARTE, brasileiro, casado, advogado ... na qualidade de denunciante'); mesma denúncia da PET 37/2026","documento (leitura assistida, versão 6)",high
+PET-2026-037,ADV023,em causa própria,"qualificação p.1 ('advogado ... na qualidade de denunciante'); OAB/DF 76.470 no fecho da PET 54/2026, do mesmo autor","documento (leitura assistida, versão 6)",high
+PET-2026-038,ADV012,em causa própria,"qualificação p.1 ('advogado, inscrito na OAB/DF sob o nº 15.347') e fecho","documento (leitura assistida, versão 6)",high
+PET-2026-042,ADV049,em causa própria,qualificação p.1 ('advogada'; timbre 'Marília Rossini Advocacia OAB/RS 13.090'),"documento (leitura assistida, versão 6)",high
+PET-2026-052,ADV049,em causa própria,"qualificação p.1 ('DENUNCIANTE: MARÍLIA GIORDANI ROSSINI, brasileira, solteira, advogada'); OAB/RS 13.090 no timbre da PET 42/2026, da mesma autora","documento (leitura assistida, versão 6)",high
+PET-2026-046,ADV013,em causa própria,mesmo denunciante da PET 33/2026 (advogado em causa própria); qualificação p.1,"documento (leitura assistida, versão 6)",high
+PET-2026-047,ADV035,procurador dos denunciantes,"qualificação p.1 ('por seu procurador, advogado LEANDRO RIBEIRO MACIEL ... OAB SC017849')","documento (leitura assistida, versão 6)",high
+PET-2026-048,ADV067,em causa própria,"qualificação p.1 ('advogado, inscrito na OAB/SP sob nº 227.726 ... na qualidade de cidadão') e fecho","documento (leitura assistida, versão 6)",high
+PET-2026-054,ADV023,em causa própria,qualificação p.1 ('OAB/DF 76.470') e fecho,"documento (leitura assistida, versão 6)",high
+PET-2016-011,ADV008,em causa própria (coautor),qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2016-011,ADV068,em causa própria (coautor),qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2016-011,ADV003,em causa própria (coautor),qualificação no início da peça (p. 3),documento (extração automática),medium
+PET-2017-002,ADV020,em causa própria (coautor),qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2018-004,ADV053,em causa própria (coautor),qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-002,ADV064,em causa própria (coautor),qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-007,ADV053,em causa própria (coautor),qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-013,ADV053,em causa própria (coautor),qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-014,ADV053,em causa própria (coautor),qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2019-014,ADV040,em causa própria (coautor),qualificação no início da peça (p. 1),documento (extração automática),medium
+PET-2020-019,ADV062,em causa própria (coautor),qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2023-005,ADV059,em causa própria (coautor),qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2026-030,ADV002,em causa própria (coautor),qualificação no início da peça (p. 2),documento (extração automática),medium
+PET-2026-047,ADV024,em causa própria (coautor),qualificação no início da peça (p. 29),documento (extração automática),medium

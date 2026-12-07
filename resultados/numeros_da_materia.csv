@@ -1,0 +1,10 @@
+indicador,valor,o_que_significa
+Pedidos analisados (2016 a set./2026),205,Pedidos contra ministros do STF registrados no Senado no recorte
+Comparações possíveis entre os pedidos,20.910,"Cada pedido comparado com todos os outros, uma vez"
+Comparações lidas nos PDFs,90,Lidas uma a uma pela reportagem
+Comparações confirmadas como reúso,87,Trecho encontrado e com texto próprio
+Pedidos parados no Senado,135,Ainda sem decisão: aguardando despacho ou tramitando
+Parados com reúso confirmado,60 (44%),Número mínimo: comparações não lidas podem ter mais casos
+Parados com texto de outras pessoas,18,O trecho repetido vem de pedido assinado por outra pessoa
+Pedidos do recorte com reúso confirmado,84 (41%),Parados e encerrados juntos; também é número mínimo
+Maior grupo ligado pelo mesmo texto,24,"Pedidos ligados entre si, direta ou indiretamente"
