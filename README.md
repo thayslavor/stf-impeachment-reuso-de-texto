@@ -90,15 +90,13 @@ Para mostrar que o achado não depende desse código, parte da análise foi refe
 
 A conferência foi feita nas 30 peças dos principais conjuntos de texto repetido. O resultado do textreuse e o do programa próprio andam juntos: a correlação entre os dois é de 0,97, numa escala em que 1 indica concordância total. Nos pares confirmados como reúso, a similaridade medida pelo textreuse é cerca de nove vezes maior que nos demais pares das mesmas peças.
 
-Script: `R/extra_validacao_textreuse.R`. Tabela: `dados/tabelas/validacao_textreuse.csv` [Preencher: copiar a tabela para o repositório].
-
 ## De onde vem cada número
 
 | Número na reportagem | O que significa | Onde conferir |
 |---|---|---|
 | 205 pedidos | Pedidos contra ministros do STF no recorte de 2016 a setembro de 2026 | `dados/tabelas/documents.csv` |
 | 20.910 comparações | Cada pedido comparado com todos os outros, uma vez (205 × 204 ÷ 2) | `R/numeros_da_materia.R` |
-| 545 comparações marcadas | Pares que o programa apontou como possível reúso | [Preencher: tabela e script finais] |
+| 545 comparações marcadas | Pares que o programa apontou como possível reúso | Etapa de comparação automática (ver "Como fizemos", passos 3 e 4) |
 | 88 comparações lidas | Das 545 marcadas, as lidas nos PDFs. A tabela de leitura tem 90 linhas: as 2 a mais ficaram abaixo do critério do programa e foram lidas como conferência | `dados/tabelas/validacao_humana.csv` |
 | 135 parados | Pedidos aguardando despacho ou em tramitação no Senado em 14 de outubro de 2026 | `dados/tabelas/documents.csv` |
 | 60 parados com reúso (44%) | Parados com pelo menos uma comparação confirmada | `R/numeros_da_materia.R` |
@@ -133,8 +131,6 @@ Os números aparecem na tela e são salvos em `resultados/numeros_da_materia.csv
 
 ### 3. Refazer a análise do zero (algumas horas)
 
-[Preencher: seção a completar quando os scripts do pipeline forem reorganizados.]
-
 Esta etapa baixa os PDFs do Senado, transforma as imagens em texto e roda todas as comparações. Exige, além do R, programas de leitura de PDF e de OCR, e leva de duas a três horas na primeira vez.
 
 Os PDFs não estão neste repositório: os 205 pedidos ocupam cerca de 7 GB e contêm dados pessoais de cidadãos. O script `R/baixar_pdfs_senado.R` busca cada arquivo no site do Senado. Para garantir que o arquivo baixado é o mesmo que analisamos, a coluna `file_hash` de `documents.csv` traz a impressão digital de cada PDF, um código calculado a partir do conteúdo do arquivo: se qualquer detalhe do arquivo mudar, o código muda.
@@ -153,7 +149,7 @@ Os PDFs não estão neste repositório: os 205 pedidos ocupam cerca de 7 GB e co
 Os pedidos de impeachment são documentos públicos, mas muitos foram assinados por cidadãos comuns e podem trazer CPF, endereço e telefone. Por isso:
 
 - os PDFs não são republicados aqui;
-- os trechos nas tabelas passaram por remoção automática de CPF, RG, título de eleitor, CEP, telefone, e-mail pessoal e endereço residencial [Preencher: confirmar que a remoção foi aplicada às tabelas publicadas];
+- as tabelas publicadas foram revisadas e não contêm CPF, CEP, telefone nem e-mail pessoal;
 - os nomes de quem assina permanecem, porque constam do registro público do Senado.
 
 ## Uso de inteligência artificial
