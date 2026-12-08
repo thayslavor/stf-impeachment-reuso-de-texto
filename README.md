@@ -159,9 +159,11 @@ Os pedidos de impeachment são documentos públicos, mas muitos foram assinados 
 
 ## Uso de inteligência artificial
 
-[Preencher: texto a validar com a edição da Agência Pública.]
+A metodologia e o código em R foram desenvolvidos pela autora. Ela definiu as perguntas da investigação, o critério de reúso de texto e a regra de contagem, e escreveu e organizou as etapas da análise.
 
-O código da análise foi escrito com apoio de um assistente de inteligência artificial (Claude, da Anthropic) e revisado pela autora. A IA também fez uma primeira leitura dos trechos em comum. **Nenhum número publicado depende só dessa leitura**: todas as comparações que sustentam os números da reportagem foram lidas por uma pessoa nos documentos originais.
+Um assistente de inteligência artificial (Claude, da Anthropic) foi usado como apoio na escrita e na revisão do código. Todas as etapas foram conferidas pela autora antes de seguir para a próxima.
+
+A IA também fez uma primeira leitura dos trechos em comum entre os pedidos. Nenhum número publicado depende só dessa leitura: todas as comparações que sustentam os números da reportagem foram lidas pela autora nos documentos originais.
 
 ## Limitações
 
