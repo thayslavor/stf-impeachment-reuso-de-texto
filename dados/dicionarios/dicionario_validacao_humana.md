@@ -89,7 +89,7 @@ Cada informação aparece duas vezes: com final `_a` para a primeira peça e `_b
 **Lacunas conhecidas nesta tabela:**
 
 - `o_que_e_o_trecho` foi digitado de formas diferentes ("texto próprio" e "texto proprio"). O script retira os acentos antes de contar, então as duas formas valem.
-- `quem_conferiu` e `data_conferencia` estão preenchidas só nas comparações V082 a V090. [Preencher: completar as 81 primeiras com "Thays Lavor" e a data de fechamento, 12/10/2026, ou explicar a ausência.]
+- `quem_conferiu` e `data_conferencia` estão preenchidas só nas comparações V082 a V090, lidas em 15/10/2026. As 81 primeiras (V001 a V081) também foram lidas por Thays Lavor, com a leitura fechada em 12/10/2026.
 
 ## Tabelas relacionadas
 
