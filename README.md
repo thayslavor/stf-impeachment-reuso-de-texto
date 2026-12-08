@@ -47,7 +47,7 @@ Especialistas consultados pela reportagem reforçam essa leitura. Para Fernanda 
 
 **4. Separar o que é cópia de lei.** Dois pedidos podem ter o mesmo trecho só porque citam a mesma lei ou a mesma decisão judicial. Isso não é reúso. O programa desconta esses trechos com a ajuda de uma lista de frases jurídicas comuns. Um par só é marcado quando tem pelo menos 150 palavras de texto próprio em comum ou uma sequência idêntica de 50 palavras ou mais. Com esse critério, o programa marcou 545 comparações.
 
-**5. Ler nos documentos originais.** O programa aponta; a confirmação é humana. A repórter abriu os PDFs na página indicada, conferiu se o trecho estava lá e classificou o que ele era: texto próprio, transcrição de lei ou decisão, ou citação de livro de direito. Foram lidas as 88 comparações com indícios mais fortes. As que eram só transcrição foram descartadas.
+**5. Ler nos documentos originais.** O programa aponta; a confirmação é humana. A jornalista e pesquisadora abriu os PDFs na página indicada, conferiu se o trecho estava lá e classificou o que ele era: texto próprio, transcrição de lei ou decisão, ou citação de livro de direito. Foram lidas as 88 comparações com indícios mais fortes. As que eram só transcrição foram descartadas.
 
 ## Os conceitos por trás do método
 
@@ -154,7 +154,7 @@ Os pedidos de impeachment são documentos públicos, mas muitos foram assinados 
 
 ## Uso de inteligência artificial
 
-A metodologia e o código em R foram desenvolvidos pela autora. Ela definiu as perguntas da investigação, o critério de reúso de texto e a regra de contagem, e escreveu e organizou as etapas da análise.
+A metodologia e o código em R foram desenvolvidos pela autora, a jornalista e pesquisadora Thays Lavor. Ela definiu as perguntas da investigação, o critério de reúso de texto e a regra de contagem, e escreveu e organizou as etapas da análise.
 
 Um assistente de inteligência artificial (Claude, da Anthropic) foi usado como apoio na escrita e na revisão do código. Todas as etapas foram conferidas pela autora antes de seguir para a próxima.
 
@@ -195,6 +195,6 @@ Os PDFs dos pedidos de impeachment são documentos públicos do Senado Federal e
 
 ## Autoria e contato
 
-Análise de dados e reportagem: Thays Lavor, para a Agência Pública.
+Análise de dados e reportagem: Thays Lavor, jornalista e pesquisadora, para a Agência Pública.
 
 Contato: [thays.lavor@gmail.com](mailto:thays.lavor@gmail.com)
