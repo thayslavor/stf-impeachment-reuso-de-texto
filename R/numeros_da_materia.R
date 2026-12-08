@@ -85,7 +85,7 @@ advogados <- ler("document_lawyers.csv")    # cada linha: um advogado de um pedi
 # -----------------------------------------------------------------------------
 # Regra definida antes de contar: a comparação só conta se as duas condições
 # forem verdadeiras.
-#   a) A pesquisadora encontrou o trecho na página indicada do PDF
+#   a) A jornalista e pesquisadora encontrou o trecho na página indicada do PDF
 #      (coluna confere_sim_nao = "SIM").
 #   b) O trecho é texto escrito para o pedido, e não só cópia de uma lei ou de
 #      uma decisão judicial (coluna o_que_e_o_trecho contém "texto próprio").
