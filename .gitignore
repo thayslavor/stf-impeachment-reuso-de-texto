@@ -1,0 +1,8 @@
+# PDFs baixados do Senado: não vão para o repositório (tamanho e dados pessoais)
+pdfs/
+# Notas internas de validação
+NOTAS_PARA_THAYS.md
+# Arquivos do RStudio
+.Rhistory
+.RData
+.Rproj.user/
