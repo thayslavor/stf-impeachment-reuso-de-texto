@@ -4,7 +4,7 @@
 
 É o registro da leitura humana. Cada linha é uma **comparação**: dois pedidos de impeachment colocados lado a lado, com o trecho que o programa encontrou em comum e a página de cada um.
 
-A pesquisadora abriu os dois PDFs na página indicada, conferiu se o trecho estava lá e anotou o que ele era. Os números de reúso publicados na reportagem saem desta tabela, pelo script `R/numeros_da_materia.R`.
+A jornalista e pesquisadora Thays Lavor abriu os dois PDFs na página indicada, conferiu se o trecho estava lá e anotou o que ele era. Os números de reúso publicados na reportagem saem desta tabela, pelo script `R/numeros_da_materia.R`.
 
 | | |
 |---|---|
