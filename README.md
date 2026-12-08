@@ -28,7 +28,6 @@ Especialistas consultados pela reportagem reforçam essa leitura. Para Fernanda 
 
 > "Uma petição pode ser formalmente individual e, ao mesmo tempo, integrar uma dinâmica mais ampla de mobilização e pressão política sobre uma instituição."
 
-[Preencher: incluir outros especialistas citados na versão publicada da reportagem.]
 
 ## O que encontramos
 
