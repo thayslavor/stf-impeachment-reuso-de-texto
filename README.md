@@ -1,6 +1,6 @@
 # Pedidos de impeachment de ministros do STF: o reúso de texto
 
-Dados, código e método da reportagem **Pedidos de impeachment contra ministros do STF repetem textos que circulam há uma década**, da Agência Pública, publicada em 8 de dezembro de 2026 ([Preencher: link]).
+Dados, código e método da reportagem **Pedidos de impeachment contra ministros do STF repetem textos que circulam há uma década**, da Agência Pública, publicada em 8 de dezembro de 2026 ([leia a reportagem](https://apublica.org/2026/12/impeachment-stf-pedidos-repetem-textos-que-circulam-ha-uma-decada/)).
 
 Este repositório existe para que qualquer pessoa possa conferir de onde vem cada número da reportagem. Não é preciso saber programar para usar boa parte dele: as tabelas abrem no Excel e cada etapa está explicada em português.
 
@@ -27,7 +27,6 @@ Especialistas consultados pela reportagem reforçam essa leitura. Para Fernanda 
 > "A repetição de uma acusação não aumenta, por si só, sua consistência jurídica, mas pode ampliar sua visibilidade e seus efeitos políticos."
 
 > "Uma petição pode ser formalmente individual e, ao mesmo tempo, integrar uma dinâmica mais ampla de mobilização e pressão política sobre uma instituição."
-
 
 ## O que encontramos
 
@@ -190,11 +189,11 @@ Os PDFs dos pedidos de impeachment são documentos públicos do Senado Federal e
 
 **Este repositório (dados, código e método):**
 
-> LAVOR, Thays. *Pedidos de impeachment de ministros do STF: o reúso de texto*. Dados e código da reportagem "Pedidos de impeachment contra ministros do STF repetem textos que circulam há uma década". Agência Pública, 2026. Disponível em: [Preencher: link do repositório].
+> LAVOR, Thays. *Pedidos de impeachment de ministros do STF: o reúso de texto*. Dados e código da reportagem "Pedidos de impeachment contra ministros do STF repetem textos que circulam há uma década". Agência Pública, 2026. Disponível em: https://github.com/thayslavor/stf-impeachment-reuso-de-texto.
 
 **A reportagem:**
 
-> LAVOR, Thays. Pedidos de impeachment contra ministros do STF repetem textos que circulam há uma década. *Agência Pública*, 8 dez. 2026. Disponível em: [Preencher: link da reportagem].
+> LAVOR, Thays. Pedidos de impeachment contra ministros do STF repetem textos que circulam há uma década. *Agência Pública*, 8 dez. 2026. Disponível em: https://apublica.org/2026/12/impeachment-stf-pedidos-repetem-textos-que-circulam-ha-uma-decada/.
 
 **Para republicar a reportagem**, siga as regras da Agência Pública, que distribui suas reportagens gratuitamente sob a licença Creative Commons CC BY-ND: o nome da Pública e da autora devem aparecer com destaque no alto do texto, ao lado do selo de republicação da agência. A licença CC BY-ND permite republicar o texto com crédito, mas não permite alterar o conteúdo; só títulos e intertítulos podem ser adaptados ao estilo do veículo. As regras completas estão em [apublica.org/republique](https://apublica.org/republique).
 
